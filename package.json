@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "eslint": "^9.0.0",
-    "mocha": "^12.0.3",
+    "mocha": "^11.4.0",
     "nodemon": "^3.1.4",
     "supertest": "^7.0.0"
   },
@@ -28,7 +28,7 @@
     "hapi": "^18.1.0",
     "hapi-pino": "^12.1.0",
     "helmet": "^8.0.0",
-    "inert": "^5.1.3",
+    "inert": "^2.0.0",
     "pino-http": "^10.3.0",
     "simple-git": "^4.1.0",
     "swagger-ui-express": "^5.0.1",
@@ -39,6 +39,9 @@
   "scripts": {
     "start": "node main.mjs",
     "test": "node test.mjs",
-        "postinstall": "npm install cyberchef --no-save --ignore-scripts && node ./postinstall.js"
+    "postinstall": "npm install cyberchef --no-save --ignore-scripts && node ./postinstall.js"
+  },
+  "allowScripts": {
+    "@scarf/scarf@1.4.0": true
   }
 }
